@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Card</title>
+  <style>
+    /* --- Reset --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #680d24ff, #fcb69f);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100;
+      padding: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      overflow: hidden;
+      max-width: 320px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+      height: 220px;
+    }
+
+    .card-content {
+      padding: 18px;
+    }
+
+    .card-content h2 {
+      font-size: 20px;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+
+    .card-content .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #ff6a00;
+    }
+
+    /* Responsive */
+    @media (max-width: 500px) {
+      .card {
+        max-width: 90%;
+      }
+      .card img {
+        height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Product Card -->
+  <div class="card">
+    <img src="2.jpEg" alt="Product Image">
+    <div class="card-content">
+      <h2>CHIRAG ONE & ONLY PIC STORE</h2>
+      <p>PHOTOGRPHY ALL TYPE  <BR>
+      CONTACT NO. 9874521478.<BR>
+      TIME MONDAY - SUNDAY 10AM TO 9PM </p>
+      <div class=" START PRICE">₹500</div>
+    </div>
+  </div>
+</body>
+</html>
